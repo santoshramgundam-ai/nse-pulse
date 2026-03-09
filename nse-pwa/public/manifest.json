@@ -1,0 +1,16 @@
+{
+  "name": "NSE Market Pulse",
+  "short_name": "NSE Pulse",
+  "description": "Daily NSE breadth report – 52W High/Low, 200 MA, top movers",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["finance", "utilities"],
+  "lang": "en-IN"
+}
